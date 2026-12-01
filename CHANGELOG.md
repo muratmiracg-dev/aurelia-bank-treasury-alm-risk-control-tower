@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- The ALCO workbook, executive deck and PDF report no longer show superseded figures. They
+  still said combined-stress survival was 30 days "within the floor", rapid-run survival 7 days,
+  worst EVE loss 13.7% of Tier 1 and FX the only formal breach. They now show 27 days (RL06
+  breach), 5 days, 13.9% (no cross-currency offset; the workbook's `IRRBB EVE!C4` formula now
+  sums each scenario's currency losses) and two breaches. The files were patched in place so
+  their charts and layout are unchanged, and the deck/report test and coverage figures were
+  refreshed (103 tests, 94.62%). New `tests/test_deliverable_consistency.py` compares the
+  workbook's cached values and the deck's figures with `artifacts/results/`.
 - The liquidity survival horizon was the first ladder day with *negative* cumulative net
   liquidity, so it credited survival up to a day on which the bank had already run out. The
   combined scenario is TRY 24.95bn positive on day 7 and TRY 3.24bn negative on day 30, yet it
