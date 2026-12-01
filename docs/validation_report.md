@@ -4,8 +4,8 @@
 
 | Test | Result |
 |---|---:|
-| Automated tests | 46 passed |
-| Line coverage | 93.88% (above the 90% quality gate) |
+| Automated tests | 103 passed |
+| Coverage (line + branch) | 94.62% (above the 90% quality gate) |
 | Data-quality controls | 10 / 10 passed |
 | Accounting difference | effectively zero |
 | Principal cash-flow maximum reconciliation error | below TRY 0.0001 million |

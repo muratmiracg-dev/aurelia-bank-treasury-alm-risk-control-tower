@@ -3,7 +3,7 @@
 [![CI](https://github.com/muratmiracg-dev/aurelia-bank-treasury-alm-risk-control-tower/actions/workflows/ci.yml/badge.svg)](https://github.com/muratmiracg-dev/aurelia-bank-treasury-alm-risk-control-tower/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/muratmiracg-dev/aurelia-bank-treasury-alm-risk-control-tower/actions/workflows/codeql.yml/badge.svg)](https://github.com/muratmiracg-dev/aurelia-bank-treasury-alm-risk-control-tower/actions/workflows/codeql.yml)
 [![Tests](https://img.shields.io/badge/tests-97%20passed-15803D)](tests)
-[![Coverage](https://img.shields.io/badge/coverage-93.88%25-15803D)](docs/validation_report.md)
+[![Coverage](https://img.shields.io/badge/coverage-94.62%25-15803D)](docs/validation_report.md)
 [![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0E7490)](LICENSE)
 
@@ -114,13 +114,12 @@ The data classes are never blended silently:
 | [`artifacts/figures`](artifacts/figures) | Reproducible management visuals |
 | [`docs`](docs) | Methodology, provenance, validation, risk register and ALCO playbook |
 
-> **Deliverable freshness.** The workbook, deck and PDF report are hand-built snapshots from
-> before the EVE (#18) and survival-horizon (#21) corrections, and no script regenerates them.
-> They still show the superseded figures: combined-stress survival **30 days, within the floor**
-> (now **27 days, a breach**), rapid-run survival **7 days** (now **5**), worst EVE loss
-> **13.7%** of Tier 1 (now **13.9%**), and FX as the **only** formal breach (now **two**: FX and
-> combined survival). `artifacts/results/` and this README are authoritative. Each regeneration
-> is checked against them in CI.
+> **Deliverable freshness.** The workbook, deck and PDF report are hand-built snapshots that no
+> script regenerates. They were brought up to date with the EVE (#18) and survival-horizon (#21)
+> corrections (combined survival 27 days, a breach; rapid-run survival 5 days; worst EVE loss
+> 13.9% of Tier 1; two formal breaches), and `tests/test_deliverable_consistency.py` checks the
+> workbook's cached values and the deck's figures against `artifacts/results/` so a later
+> correction cannot leave them stale again. `artifacts/results/` remains authoritative.
 
 Power BI assets are intentionally source-controlled as transparent DAX, theme and dashboard specifications. The repository does not claim that an unverified `.pbix` or `.pbip` file has been rendered.
 

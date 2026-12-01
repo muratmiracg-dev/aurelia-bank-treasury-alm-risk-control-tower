@@ -8,12 +8,12 @@
 
 ## Yönetici özeti
 
-Model bir resmî risk iştahı ihlali ve bir yönetim erken uyarısı üretiyor:
+Model iki resmî risk iştahı ihlali ve bir yönetim erken uyarısı üretiyor:
 
 - Toplam mutlak döviz açık pozisyonu özkaynağın **%33,3'ü**; iç limit **%20,0**.
-- Birleşik stres altında LCR vekil oranı **%94,8'e** düşüyor ve hayatta kalma süresi **30 günlük** tabana ulaşıyor.
+- Birleşik stres altında LCR vekil oranı **%94,8'e** düşüyor ve hayatta kalma süresi **27 güne** iniyor; **30 günlük** tabanın altında, resmî ihlal.
 - Ağır fakat keşif amaçlı hızlı dijital mevduat çıkışı senaryosunda LCR vekili **%78,1'e**,
-  hayatta kalma süresi **7 güne** düşüyor ve HQLA tamponu **1,46 milyar TL** ek değer kaybediyor.
+  hayatta kalma süresi **5 güne** düşüyor ve HQLA tamponu **1,46 milyar TL** ek değer kaybediyor.
 - En kötü EVE kaybı Tier 1 sermayenin **%13,9'u** (paralel artış; Basel toplamasında para birimleri
   arasında kazanç-kayıp mahsubu yapılmaz); **%15,0** limitin içinde fakat tampon sınırlı.
 - Bir yıllık en yüksek mutlak NII duyarlılığı **%5,8**; **%12,0** limitin içinde.
@@ -80,13 +80,11 @@ Kaynaklar ve sınıflandırmalar [veri kökeni dokümanında](docs/data_provenan
 | [SQL katmanı](sql) | Şema, view ve analitik sorgular |
 | [Yöntem ve yönetişim](docs) | Metodoloji, doğrulama, risk kaydı ve ALCO playbook |
 
-> **Teslimat güncelliği.** Excel, sunum ve PDF rapor; EVE (#18) ve hayatta kalma süresi (#21)
-> düzeltmelerinden önce elle hazırlanmış anlık görüntülerdir ve onları yeniden üreten bir
-> betik yoktur. Bu dosyalarda eski değerler görünür: birleşik streste hayatta kalma **30 gün,
-> sınır içinde** (güncel: **27 gün, ihlal**), hızlı dijital kaçışta **7 gün** (güncel: **5**),
-> en kötü EVE kaybı Tier 1'in **%13,7**'si (güncel: **%13,9**) ve tek resmî ihlal olarak FX
-> (güncel: FX ve birleşik stres hayatta kalma, **iki** ihlal). Geçerli değerler
-> `artifacts/results/` ve README'dedir; CI her yeniden üretimi bunlarla karşılaştırır.
+> **Teslimat güncelliği.** Excel, sunum ve PDF rapor, onları yeniden üreten bir betik olmadan
+> elle hazırlanmış anlık görüntülerdir. EVE (#18) ve hayatta kalma süresi (#21) düzeltmelerine
+> göre güncellendiler (birleşik stres hayatta kalma 27 gün, ihlal; hızlı kaçış 5 gün; en kötü EVE
+> kaybı Tier 1'in %13,9'u; iki resmî ihlal). `tests/test_deliverable_consistency.py` çalışma
+> kitabındaki önbellek değerlerini ve sunumdaki rakamları `artifacts/results/` ile karşılaştırır.
 
 ## Kurulum ve çalıştırma
 
